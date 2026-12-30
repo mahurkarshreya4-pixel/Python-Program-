@@ -1,0 +1,12 @@
+Print(AI Chatbot Started!")
+while True:
+user = input("You: ").lower()
+if user == "hello":
+print("Bot: Hello! How are you?")
+elif user == "name":
+print("Bot: I am a Python chatbot.")
+elif user == "bye":
+print("Bot: Goodbye!")
+break
+else:
+print("Bot: Sorry, I don't understand.")
