@@ -1,0 +1,8 @@
+import matplotlib.pyplot as plt
+students = ["Amit", "Sneha", "Rahul", "Priya"]
+marks = [70, 85, 65, 90]
+plt.bar(students, marks)
+plt.xlabel("students")
+plt.ylabel("marks")
+plt.title("student performance")
+plt.show()
